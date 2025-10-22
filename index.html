@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DD-Digital — SaaS Demo</title>
+  <meta name="description" content="DD-Digital — Freelance Full-Stack Developer — Flutter | PHP | MySQL | SaaS | Web Apps — Demo SaaS landing page." />
+  <meta property="og:title" content="DD-Digital — SaaS Demo" />
+  <meta property="og:description" content="DD-Digital — Freelance Full-Stack Developer — Flutter | PHP | MySQL | SaaS | Web Apps" />
+  <meta property="og:image" content="assets/preview.png" />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="DD-Digital" class="logo"/>
+      <span>DD-Digital</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <h1>DD-Digital — Build fast, ship faster</h1>
+      <p class="hero-tagline">Freelance Full-Stack Developer — Flutter | PHP | MySQL | SaaS | Web Apps</p>
+      <p class="hero-sub">Modern SaaS solutions for teams that want speed and reliability. Dark professional theme demo for GitHub Pages.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#pricing">Get Started</a>
+        <a class="btn ghost" href="#features">View features</a>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <div class="card">Product mockup</div>
+    </div>
+  </header>
+
+  <section id="features" class="section">
+    <h2>Features</h2>
+    <div class="cards" id="features-list">
+      <!-- features loaded from features.json -->
+    </div>
+  </section>
+
+  <section id="pricing" class="section alt">
+    <h2>Pricing</h2>
+    <div class="pricing-grid">
+      <div class="plan"><h3>Basic</h3><p>$9 / mo</p></div>
+      <div class="plan popular"><h3>Pro</h3><p>$29 / mo</p></div>
+      <div class="plan"><h3>Enterprise</h3><p>Contact us</p></div>
+    </div>
+  </section>
+
+  <section id="about" class="section alt">
+    <h2>About DD-Digital</h2>
+    <p>Freelance Full-Stack Developer — Flutter | PHP | MySQL | SaaS | Web Apps</p>
+    <p>DD-Digital is a demo SaaS showcase built to demonstrate modern UI for portfolios. This GitHub Pages build is fully static and ready to deploy.</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact (Demo)</h2>
+    <form id="contact-form">
+      <label>Name<input name="name" required/></label>
+      <label>Email<input name="email" type="email" required/></label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button type="submit" class="btn primary">Send message</button>
+      <p id="form-status" class="muted">Demo only — messages will not be sent. Use full-stack demo to enable backend.</p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> DD-Digital · Freelance Full-Stack Developer — Flutter | PHP | MySQL | SaaS | Web Apps</p>
+  </footer>
+
+  <script>document.getElementById('year').innerText = new Date().getFullYear();</script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

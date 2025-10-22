@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Fast onboarding",
+    "blurb": "Onboard users in minutes with pre-built templates and guides."
+  },
+  {
+    "title": "Secure by default",
+    "blurb": "Security-first architecture and encryption at rest."
+  },
+  {
+    "title": "Scalable infrastructure",
+    "blurb": "Auto-scale based on workload with built-in monitoring."
+  },
+  {
+    "title": "Integrations",
+    "blurb": "Easy integrations with third-party tools and APIs."
+  }
+]
