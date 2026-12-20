@@ -1,6 +1,6 @@
-# DD-Digital — GitHub Pages Demo (Static)
+# Tikmaal — GitHub Pages Demo (Static)
 
-This repository is a **GitHub Pages–ready**, static demo of **DD-Digital** (Dark Professional theme).
+This repository is a **GitHub Pages–ready**, static demo of **Tikmaal** (Dark Professional theme).
 
 ## Contents
 - `index.html` — Landing page
@@ -10,7 +10,7 @@ This repository is a **GitHub Pages–ready**, static demo of **DD-Digital** (Da
 - `assets/` — logo, favicon, preview image
 
 ## Deploy to GitHub Pages (quick)
-1. Create a new GitHub repository called `dd-digital` (or any name).
+1. Create a new GitHub repository called `Tikmaal` (or any name).
 2. Upload the contents of this folder to the repository root (you can drag-and-drop in GitHub web UI).
 3. Go to **Settings → Pages** (or **Pages** in the new UI), set Source to **Branch: main (or main)** and **Folder: / (root)**, and save.
 4. Your site will be available at `https://<your-github-username>.github.io/<repo-name>/` (usually within a minute).
@@ -24,4 +24,4 @@ This repository is a **GitHub Pages–ready**, static demo of **DD-Digital** (Da
 - Replace `assets/logo.svg` and `assets/preview.png` with your brand assets.
 - Update the tagline inside `index.html`.
 
-Good luck showcasing DD-Digital on Upwork!
+Good luck showcasing Tikmaal on Upwork!
